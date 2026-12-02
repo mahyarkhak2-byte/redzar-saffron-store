@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>زعفران ایرانی | Saffron</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- منوی سایت -->
+    <header>
+<img src="./images/logo-new.PNG" alt="لوگوی زعفران ایرانی" class="logo" style="width:100px; height:100px; display:block; object-fit:contain;">
+
+        <nav>
+            <a href="#home">خانه</a>
+            <a href="#products">محصولات</a>
+            <a href="#about">درباره ما</a>
+            <a href="#contact">تماس با ما</a>
+        </nav>
+    </header>
+
+    <!-- صفحه اصلی -->
+    <section id="home">
+        <h2>عطر اصالت، طعم کیفیت</h2>
+
+        <p>
+            تجربه خرید زعفران اصیل ایرانی
+            با بالاترین کیفیت
+        </p>
+<img class="hero-image" src="images/hero.jpg.png" alt="زعفران ایرانی">
+        <button onclick="showMessage()">
+            مشاهده محصولات
+        </button>
+    </section>
+
+    <!-- محصولات -->
+    <section id="products">
+
+        <h2>محصولات ما</h2>
+
+        <div class="product">
+            <img src="images/product1.jpg.png" alt="زعفران نگین">
+            <h3>زعفران نگین</h3>
+            <p>زعفران ممتاز ایرانی</p>
+            <p>وزن: ۱ گرم</p>
+            <p class="product-price">استعلام قیمت</p>
+
+<button onclick="addToCart('زعفران نگین', '۱ گرم')">
+    افزودن به سبد خرید
+</button>
+
+        </div>
+<div class="product">
+
+    <img src="images/product2.jpg.png" alt="زعفران ایرانی">
+
+    <h3>زعفران ممتاز</h3>
+
+    <p>زعفران اصیل ایرانی</p>
+
+    <p>وزن: ۳ مثقال</p>
+    <p class="product-price">استعلام قیمت</p>
+<button onclick="addToCart('زعفران ممتاز', '۳ مثقال')">
+    افزودن به سبد خرید
+</button>
+
+</div>
+    </section>
+    <!-- سبد خرید -->
+<section id="cart">
+    <h2>سبد خرید من</h2>
+
+    <div id="cart-items">
+        <p>سبد خرید شما خالی است.</p>
+    </div>
+
+    <h3>تعداد محصولات: <span id="cart-count">0</span></h3>
+
+    <button onclick="checkoutCart()">
+        ثبت سفارش از طریق واتساپ
+    </button>
+</section>
+
+    <!-- درباره ما -->
+    <section id="about">
+        <h2>درباره ما</h2>
+<img class="about-image" src="images/about.jpg.png" alt="درباره زعفران ایرانی">
+        <p>
+            ما در زمینه عرضه و صادرات زعفران
+            باکیفیت ایرانی فعالیت می‌کنیم.
+        </p>
+    </section>
+
+    <!-- تماس -->
+
+<section id="contact">
+
+    <h2>ارتباط با ما</h2>
+
+    <p class="contact-intro">
+        برای سفارش زعفران اصیل ایرانی
+        با ما در ارتباط باشید.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>راه‌های ارتباطی</h3>
+
+            <p>
+                <strong>شماره تماس:</strong>
+                <a href="tel:+989036909062">
+                    09036909062
+                </a>
+            </p>
+
+            <p>
+                <strong>واتساپ:</strong>
+                <a href="https://wa.me/989036909062" target="_blank"></a>
+                   target="_blank">
+                    ارسال پیام در واتساپ
+                </>
+            </p>
+
+        </div>
+<div class="social-links">
+
+    <a href="https://www.instagram.com/saffronjewel.ir"
+       target="_blank" class="social-item">
+        <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram">
+        <span>اینستاگرام</span>
+    </a>
+
+    <a href="https://wa.me/989036909062"
+       target="_blank" class="social-item">
+        <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp">
+        <span>واتساپ</span>
+    </a>
+
+    <a href="https://t.me/saffronjewel"
+       target="_blank" class="social-item">
+        <img src="https://cdn.simpleicons.org/telegram/229ED9" alt="Telegram">
+        <span>تلگرام</span>
+    </a>
+
+</div>
+        <div class="contact-form">
+
+            <h3>ارسال پیام و سفارش</h3>
+
+            <form id="contactForm"
+                  onsubmit="sendWhatsApp(event)">
+
+                <input type="text"
+                       id="customerName"
+                       placeholder="نام شما"
+                       required>
+
+                <input type="tel"
+                       id="customerPhone"
+                       placeholder="شماره تماس"
+                       required>
+
+                <textarea id="customerMessage"
+                          placeholder="متن پیام یا سفارش شما"
+                          required></textarea>
+
+                <button type="submit">
+                    ارسال از طریق واتساپ
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<footer class="main-footer">
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>SAFFRON JEWEL</h2>
+            <p>
+                زعفران ایرانی، اصالت و کیفیت در هر رشته بهترین زعفران از باغات خراسان 
+                از مزرعه تا خانه 
+                بهترین پاک کننده زعفران خاله عزرا تشکر از شما
+                اقای عباس پورقلی بهترین مدیریت کننده در خرید و فروش
+                خانم سوگند خاک خواه یکی از بیزینس ومن های بازار زعفران و مدیریت کننده خوب این حوزه هستند
+                اقای علیرضا خاک خواه با تشکر ویژه از ایشان بابت طراحی کردن این سایت و سایت های بینوالمللی
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>ارتباط با ما</h3>
+            <a href="tel:09036909062">تماس: 09036909062</a>
+            <a href="https://wa.me/989036909062" target="_blank">واتساپ</a>
+            <a href="https://www.instagram.com/saffronjewel.ir" target="_blank">اینستاگرام</a>
+            <a href="https://t.me/saffronjewel" target="_blank">تلگرام</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© تمامی حقوق برای Saffron Jewel محفوظ است.</p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
